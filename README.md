@@ -63,6 +63,7 @@ Target: E-commerce, Retailers, Marketplaces
 | **Tool Pilot** | [toolpilot.ai/submit](https://www.toolpilot.ai/submit) | Free |
 | **AI Depot** | [aidepot.co/submit](https://aidepot.co/submit) | Free |
 | **Ben's Bites** | [bensbites.co/submit](https://bensbites.co/submit) | Newsletter |
+| **[Botstest](https://botstest.com/)** | [botstest.com/submit](https://botstest.com/submit/) | Robotics/embodied AI; free community submission, optional paid plans |
 | **AI Tools Directory** | [aitoolsdirectory.com/submit](https://aitoolsdirectory.com/submit) | Free |
 
 ## Tier 3 - Chatbot Specific
