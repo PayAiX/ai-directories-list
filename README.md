@@ -94,6 +94,7 @@ Target: E-commerce, Retailers, Marketplaces
 | **Software Advice** | [softwareadvice.com/vendors](https://www.softwareadvice.com/vendors/) |
 | **Crozdesk** | [crozdesk.com/vendors](https://crozdesk.com/vendors) |
 | **Software Suggest** | [softwaresuggest.com/vendors](https://www.softwaresuggest.com/vendors) |
+| [ReMynd](https://remyndai.com) | [remyndai.com](https://remyndai.com) |
 
 ## Tier 6 - Community & Social
 
