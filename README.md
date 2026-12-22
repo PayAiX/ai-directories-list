@@ -56,6 +56,7 @@ Target: E-commerce, Retailers, Marketplaces
 | **There's An AI For That** | [theresanaiforthat.com/submit](https://theresanaiforthat.com/submit/) | High traffic |
 | **Future Tools** | [futuretools.io/submit-a-tool](https://www.futuretools.io/submit-a-tool) | Popular |
 | **Futurepedia** | [futurepedia.io/submit-tool](https://www.futurepedia.io/submit-tool) | 50k+ tools |
+| **Tool Index** | [toolindex.net/submit](https://toolindex.net/submit) | Free with link back, or paid |
 | **TopAI.tools** | [topai.tools/submit](https://topai.tools/submit) | Growing |
 | **AI Tool Hunt** | [aitoolhunt.com/submit](https://www.aitoolhunt.com/submit) | Free |
 | **Easy With AI** | [easywithai.com/submit](https://easywithai.com/submit/) | Free |
