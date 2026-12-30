@@ -89,6 +89,7 @@ Target: E-commerce, Retailers, Marketplaces
 
 | Directory | Submit URL |
 |-----------|------------|
+| **Altworthy** | [altworthy.com/submit](https://altworthy.com/submit) |
 | **Slant** | [slant.co/contribute](https://www.slant.co/contribute) |
 | **StackShare** | [stackshare.io/submit](https://stackshare.io/submit) |
 | **Software Advice** | [softwareadvice.com/vendors](https://www.softwareadvice.com/vendors/) |
