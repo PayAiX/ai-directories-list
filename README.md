@@ -47,6 +47,7 @@ Target: E-commerce, Retailers, Marketplaces
 | **Capterra** | [capterra.com/vendors/sign-up](https://www.capterra.com/vendors/sign-up) | Review | 5min |
 | **AlternativeTo** | [alternativeto.net/add-application](https://alternativeto.net/add-application/) | Directory | 3min |
 | **SaaSHub** | [saashub.com/submit](https://www.saashub.com/submit) | Directory | 3min |
+| **AffiliList** | [affililist.com/submit](https://www.affililist.com/submit) | SaaS / Affiliate | SaaS Affiliate Directory |
 | **GetApp** | [getapp.com/submit](https://www.getapp.com/submit) | Review | 5min |
 
 ## Tier 2 - AI Specific Directories
